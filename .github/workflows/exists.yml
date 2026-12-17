@@ -12,3 +12,7 @@ jobs:
 
       - name: js exists
         run: test -f index.js
+
+
+      - name: js exists
+        run: node --check index.js
