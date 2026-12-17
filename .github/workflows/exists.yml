@@ -1,0 +1,14 @@
+name:
+on: push
+jobs:
+  existing_or_not:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download files
+        uses: actions/checkout@v4
+
+      - name: html exists
+        run: test -f index.html
+
+      - name: js exists
+        run: test -f index.js
